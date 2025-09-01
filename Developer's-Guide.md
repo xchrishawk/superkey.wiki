@@ -78,3 +78,35 @@ avrdude -c avrispmkii -P usb -p m1284p -U flash:w:superkey.ihex -D -V
 - The `-V` argument is optional, and disables the post-upload verification.
 
 A future improvement is to support firmware uploads via the serial interface.
+
+## Build Configuration
+
+SuperKey supports a large number of build options to allow configuring your device. These options (and their default values) are defined in `configuration.cmake` in the root directory. Option values are injected into the source code as preprocessor `#define`s by the build system.
+
+#### Feature Enablements
+
+- `FEATURE_ENABLE_DEBUG_PORT` - Set to `_FEATURE_OFF` to omit the debug port from the build.
+
+#### Feature Options
+
+- `FEATURE_OPT_INTF_PORT_BAUD` - Baud rate for the interface serial port (`usart_baud_t`).
+- `FEATURE_OPT_DEBUG_PORT_BAUD` - Baud rate for the debug serial port (`usart_baud_t`).
+
+#### Configuration Defaults
+
+- `CONFIG_DFLT_WPM` - Default words-per-minute setting. (`wpm_t`)
+- `CONFIG_DFLT_WPM_ELEMENT_SCALE` - Default element scale for all Morse code elements. (`wpm_element_scale_t`)
+- `CONFIG_DFLT_BUZZER_ENABLED` - Is buzzer enabled by default? (`bool`)
+- `CONFIG_DFLT_BUZZER_FREQUENCY` - Default buzzer frequency, in Hz. (`buzzer_freq_t`)
+- `CONFIG_DFLT_LED_STATUS_ENABLED` - Is the status LED enabled by default? (`bool`)
+- `CONFIG_DFLT_LED_KEY_ENABLED` - Is the keyer LED enabled by default? (`bool`)
+- `CONFIG_DFLT_IO_TYPE_TRS_(n)_(TIP/RING)` - I/O type for the `TIP` or `RING` pin of TRS connector `n`. (`io_type_t`)
+- `CONFIG_DFLT_IO_POLARITY_TRS_(n)_(TIP/RING)` - I/O polarity for the `TIP` or `RING` pin of TRS connector `n`. (`io_polarity_t`)
+- `CONFIG_DFLT_KEYER_PADDLE_MODE` - Default keyer paddle mode. (`keyer_paddle_mode_t`)
+- `CONFIG_DFLT_KEYER_PADDLE_INVERT` - Are keyer paddles inverted by default? (`bool`)
+
+#### Device Pinout
+
+- `PIN_IO_PIN_TRS_(n)_(TIP/RING)` - GPIO pin for the `TIP` or `RING` pin of TRS connector `n`. (`gpio_pin_t`)
+- `PIN_LED_STATUS` - GPIO pin for the status LED. (`gpio_pin_t`)
+- `PIN_LED_KEY` - GPIO pin for the keyer LED. (`gpio_pin_t`)

@@ -1,1 +1,0 @@
-This page will someday be a user's guide for SuperKey. The device is still in the prototype stage, and is not yet ready for production.

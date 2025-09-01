@@ -1,1 +1,1 @@
-Welcome to the superkey wiki!
+Welcome to the SuperKey wiki!

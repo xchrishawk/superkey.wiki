@@ -91,8 +91,8 @@ SuperKey supports a large number of build options to allow configuring your devi
 
 #### Feature Options
 
-- `FEATURE_OPT_INTF_PORT_BAUD` - Baud rate for the interface serial port (`usart_baud_t`).
-- `FEATURE_OPT_DEBUG_PORT_BAUD` - Baud rate for the debug serial port (`usart_baud_t`).
+- `FEATURE_OPT_INTF_PORT_BAUD` - Baud rate for the interface serial port. (`usart_baud_t`)
+- `FEATURE_OPT_DEBUG_PORT_BAUD` - Baud rate for the debug serial port. (`usart_baud_t`)
 
 #### Configuration Defaults
 

@@ -79,7 +79,9 @@ avrdude -c avrispmkii -P usb -p m1284p -U flash:w:superkey.ihex -D -V
 
 A future improvement is to support firmware uploads via the serial interface.
 
-## Build Configuration
+## Notes
+
+### Build Configuration
 
 SuperKey supports a large number of build options to allow configuring your device. These options (and their default values) are defined in `configuration.cmake` in the root directory. Option values are injected into the source code as preprocessor `#define`s by the build system.
 

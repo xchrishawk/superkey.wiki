@@ -85,6 +85,8 @@ A future improvement is to support firmware uploads via the serial interface.
 
 SuperKey supports a large number of build options to allow configuring your device. These options (and their default values) are defined in `configuration.cmake` in the root directory. Option values are injected into the source code as preprocessor `#define`s by the build system.
 
+You should not normally edit `configuration.cmake` - instead, update `build/CMakeCache.txt` once the build system has been initialized. Any changes you make to that file will be immediately included in the next build.
+
 #### Feature Enablements
 
 - `FEATURE_ENABLE_DEBUG_PORT` - Set to `_FEATURE_OFF` to omit the debug port from the build.

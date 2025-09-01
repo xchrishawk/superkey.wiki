@@ -2,6 +2,12 @@
 
 This guide describes the SuperKey's hardware.
 
+## PCB Layout
+
+The general layout of the current prototype hardware is shown below:
+
+<img width="800" height="452" alt="pcb_layout" src="https://github.com/user-attachments/assets/48e51617-bd74-42ce-a9fa-693ca33a8610" />
+
 ## Microcontroller
 
 The SuperKey uses an [ATmega1284P microcontroller](https://www.microchip.com/en-us/product/ATmega1284p), currently

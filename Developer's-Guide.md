@@ -61,6 +61,8 @@ this.
 - ISP `MOSI` to device `MISO` (pin 7)
 - ISP `MISO` to device `MOSI` (pin 6)
 
+<img width="500" height="368" alt="icsp" src="https://github.com/user-attachments/assets/0dad7cef-8351-4a4f-abf1-d146745c9a83" />
+
 The microcontroller fuses must be set correctly before the device will function (see the [Hardware Guide](https://github.com/xchrishawk/superkey/wiki/Hardware-Guide) for additional details). The fuses only need to be set once, and can then be left alone for the rest of the device's lifetime. The `avrdude` command to program the fuses is:
 
 ```

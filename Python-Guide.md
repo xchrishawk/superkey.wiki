@@ -1,0 +1,1 @@
+This page documents the Python scripts found in the `scripts` directory. These scripts are the primary way of configuring and interacting with the SuperKey hardware.

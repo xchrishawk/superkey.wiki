@@ -1,15 +1,18 @@
-This page documents the Python scripts found in the `scripts` directory. These scripts are the primary way of configuring and interacting with the SuperKey hardware. A standalone library (`superkey`) is provided, which acts as a wrapper for SuperKey's serial interface. The `scripts` directory also contains several handy standalone scripts:
+This page documents the Python scripts found in the `scripts` directory. These scripts are the primary way of configuring and interacting with the SuperKey hardware. 
+
+A standalone library (`superkey`) is provided, which acts as a wrapper for SuperKey's serial interface. The `scripts` directory also contains several handy standalone scripts:
 
 - `autokey.py` allows controlling the keyer directly with your keyboard.
+- `interactive.py` creates an "interactive" environment for interfacing with SuperKey with a Python REPL-like experience.
 - `example.py` shows a demonstration of using the `superkey` library, as well as demonstrating some of SuperKey's hardware features.
-- `interactive.py` creates an "interactive" environment for interfacing with SuperKey with a console-like REPL experience.
 
 The `superkey` library and the standalone scripts have no dependencies other than the built-in Python standard library. A future improvement is to improve the packaging for this library, to make it more consumable by other Python projects.
 
 ## AutoKeyer
 
-The `autokey.py` script provides a convenient interface for using the keyer's autokey mode. The following command line
-arguments are supported:
+The `autokey.py` script provides a convenient interface for using the keyer's autokey mode. When using the keyer to actively work the radio, this is normally the script you'll want to have running on your computer — it provides convenient access to send text and to set the most commonly-used options of the keyer, like the WPM.
+
+The following command line arguments are supported:
 
 - `--port` - Serial port name.
 - `--baudrate` - Serial port baud rate. (This should always be 19200.)
@@ -17,26 +20,31 @@ arguments are supported:
 - `--immediate` - Activate "immediate" mode.
 - `--silent` - If specified, input will not be echoed back to the console (only applicable to immediate mode).
 
-There are two modes of operation, as discussed below.
+There are two primary modes of operation, as discussed below.
 
 ### Normal / Buffered Mode
 
+In normal mode, you enter messages line-by-line in a console-like environment. Each message can be proof-read and edited, and is not sent to the keyer until the Enter key is pressed. In addition to text entry, several commands are supported, including:
+
+- `:q` or `:quit` - exits the keyer.
+- `:!` or `:panic` - immediately stops all keyer output.
+- `:wpm [value]` - sets WPM to `value`.
+- `:paddle [mode]` - sets paddle mode to `mode`.
+
 ### Immediate Mode
 
-Immediate mode is activated by invoking the script with theThe `autokey.py` script accepts user input from the keyboard, and immediately forwards it on to the keyer to be keyed.
-Any key press which is not a valid Morse code character is ignored. The following special key presses are supported:
+Immediate mode is activated by invoking the script with the `--immediate` argument. In immediate mode, the script accepts user input from the keyboard, and immediately forwards it on to the keyer to be keyed. Any key press which is a valid Morse code character will be queued, and immediately transmitted if the queue is empty. Any key press which is not a valid Morse code character is ignored.
+
+The following special key presses are supported:
 
 - **Backspace** - Immediately stops keying any string which was previously entered. This can be used to "cancel" input.
 - **Escape** - Exits the tool.
 
-The following notes should be observed in immediate mode:
+### Notes
 
-- Characters are queued for transmission as they are typed.
-- Newlines may be typed to help separate messages, but are ignored by the keyer.
-- Prosigns may be entered by preceding the characters with a backslash.
-  - (e.g., entering `\ar` will result in the prosign `· — · — ·` being keyed).
-- Prosigns with between 2 and 9 characters are supported by immediately following the backslash with a digit.
-  - (e.g., entering `\3sos` will result in the prosign `· · · — — — · · ·` being keyed).
+#### Prosigns
+
+The autokey script supports prosigns using the `\` key. For example, the string `\ar\` will be keyed `· — · — ·`, while the string `\sos\` will be keyed `· · · — — — · · ·` (with no spaces between the letters). This works in both normal and immediate modes.
 
 ## Interactive Python Environment
 

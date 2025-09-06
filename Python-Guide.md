@@ -37,3 +37,27 @@ The following notes should be observed in immediate mode:
   - (e.g., entering `\ar` will result in the prosign `· — · — ·` being keyed).
 - Prosigns with between 2 and 9 characters are supported by immediately following the backslash with a digit.
   - (e.g., entering `\3sos` will result in the prosign `· · · — — — · · ·` being keyed).
+
+## Interactive Python Environment
+
+The `interactive.py` script can be used to quickly enter a REPL-like environment for interfacing with your SuperKey. It
+supports the following command line arguments to set up the serial connection:
+
+- `--port` - Serial port name.
+- `--baudrate` - Serial port baud rate. (This should always be 19200.)
+- `--timeout` - Serial port timeout, in seconds.
+
+In most cases, the only required argument will be `--port`.
+
+Once the interactive session has started, you can interact with your SuperKey by directly calling any public instance
+function declared on the `Interface` class. No instance is required.
+
+```
+>>> set_buzzer_enabled(True)
+>>> get_buzzer_frequency()
+700
+>>> set_buzzer_frequency(800)
+>>> autokey('cq cq de n0vig n0vig k')
+```
+
+The `dir()` function may be used to get a list of available functions.

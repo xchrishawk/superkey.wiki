@@ -3,10 +3,13 @@ This wiki page contains links to useful CW resources which are unrelated to Supe
 # Training
 
 - [Learn CW Online](https://lcwo.net/) - Online Morse code training platform.
+- [LICW Morse Practice Page](https://longislandcw.github.io/morsebrowser/) - Training platform by LICW.
 
 # Organizations
 
-- [Long Island CW Club](https://longislandcwclub.org/) - Learn CW online!
+- [CWOps](https://cwops.org/) - Celebrating the unique art form of Morse Code.
+- [Long Island CW Club](https://longislandcwclub.org/) - Helping to expand the use and popularity of CW.
+- [Straight Key Century Club](https://www.skccgroup.com/) - The most active group of mechanical-key Morse code radiotelegraph operators in the world.
 
 # Contests
 

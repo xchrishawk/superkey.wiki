@@ -1,0 +1,13 @@
+This wiki page contains links to useful CW resources.
+
+# Organizations
+
+- [Long Island CW Club](https://longislandcwclub.org/) - Learn CW online!
+
+# Contests
+
+- [K1USN SST](https://www.k1usn.com/sst) - Slow speed contest every Sunday and Friday.
+
+# Articles
+
+- [Using a Dual Lever Paddle](https://morsecode.ninja/files/[Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf](https://morsecode.ninja/files/Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf) - Chuck Adams `K7QO`

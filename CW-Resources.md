@@ -10,4 +10,4 @@ This wiki page contains links to useful CW resources.
 
 # Articles
 
-- [Using a Dual Lever Paddle](https://morsecode.ninja/files/[Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf](https://morsecode.ninja/files/Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf) - Chuck Adams `K7QO`
+- [Using a Dual Lever Paddle](https://morsecode.ninja/files/Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf) - Chuck Adams `K7QO`

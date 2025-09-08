@@ -1,4 +1,4 @@
-This wiki page contains links to useful CW resources.
+This wiki page contains links to useful CW resources which are unrelated to SuperKey. These links are provided for reference and education only.
 
 # Organizations
 

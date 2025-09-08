@@ -1,5 +1,9 @@
 This wiki page contains links to useful CW resources which are unrelated to SuperKey. These links are provided for reference and education only.
 
+# Training
+
+- [Learn CW Online](https://lcwo.net/) - Online Morse code training platform.
+
 # Organizations
 
 - [Long Island CW Club](https://longislandcwclub.org/) - Learn CW online!

@@ -18,6 +18,7 @@ This wiki page contains links to useful CW and Morse code resources which are un
 # Articles
 
 - [Using a Dual Lever Paddle](https://morsecode.ninja/files/Chuck-Adams-K7QO-2013-Using-a-Dual-Lever-Paddle.pdf) - Chuck Adams `K7QO`
+- [Dos and Don'ts of CW Contesting](https://www.k1usn.com/Do%27s%20and%20Don%27ts%20and%20More.pdf) - Rob Brownstein `K6RB`
 
 # Miscellaneous
 

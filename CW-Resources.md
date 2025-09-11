@@ -24,5 +24,6 @@ This wiki page contains links to useful CW and Morse code resources which are un
 
 # Miscellaneous
 
+- [DX Code of Conduct](https://rsgb.org/main/operating/dx-code-of-conduct/)
 - [Morse Code World](https://morsecode.world/) - Tools and resources related to Morse code.
 - [K4ICY's CW Site](https://k4icy.com/cw.html) - Lots of good info about CW.

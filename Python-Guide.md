@@ -4,11 +4,10 @@ A standalone library (`superkey`) is provided, which acts as a wrapper for Super
 
 - `autokey.py` allows controlling the keyer directly with your keyboard.
 - `interactive.py` creates an "interactive" environment for interfacing with SuperKey with a Python REPL-like experience.
-- `example.py` shows a demonstration of using the `superkey` library, as well as demonstrating some of SuperKey's hardware features.
 
 The `superkey` library and the standalone scripts have no dependencies other than the built-in Python standard library. A future improvement is to improve the packaging for this library, to make it more consumable by other Python projects.
 
-## AutoKeyer
+## AutoKeyer (`autokey.py`)
 
 The `autokey.py` script provides a convenient interface for using the keyer's autokey mode. When using the keyer to actively work the radio, this is normally the script you'll want to have running on your computer — it provides convenient access to send text and to set the most commonly-used options of the keyer, like the WPM.
 
@@ -26,10 +25,20 @@ There are two primary modes of operation, as discussed below.
 
 In normal mode, you enter messages line-by-line in a console-like environment. Each message can be proof-read and edited, and is not sent to the keyer until the Enter key is pressed. In addition to text entry, several commands are supported, including:
 
-- `:q` or `:quit` - exits the keyer.
+- `:q` or `:quit` or `:exit` - exits the keyer.
 - `:!` or `:panic` - immediately stops all keyer output.
+- `:wpm` - prints current WPM.
 - `:wpm [value]` - sets WPM to `value`.
+- `:buzzer` - prints current buzzer state.
+- `:buzzer [on/off]` - turns buzzer on or off.
+- `:buzzer frequency [freq]` - sets the buzzer's audio frequency.
+- `:paddle` - prints the current paddle mode.
 - `:paddle [mode]` - sets paddle mode to `mode`.
+- `:trainer` - prints the current trainer mode status.
+- `:trainer [on/off]` - enables or disables trainer mode.
+- `:qm [num]` - keys the specified quick message.
+- `:qm get [num]` - prints the specified quick message.
+- `:qm set [num] [text]` - sets the specified quick message.
 
 ### Immediate Mode
 
@@ -46,7 +55,7 @@ The following special key presses are supported:
 
 The autokey script supports prosigns using the `\` key. For example, the string `\ar\` will be keyed `· — · — ·`, while the string `\sos\` will be keyed `· · · — — — · · ·` (with no spaces between the letters). This works in both normal and immediate modes.
 
-## Interactive Python Environment
+## Interactive Python Environment (`interactive.py`)
 
 The `interactive.py` script can be used to quickly enter a REPL-like environment for interfacing with your SuperKey. It
 supports the following command line arguments to set up the serial connection:
